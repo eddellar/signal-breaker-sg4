@@ -1,0 +1,24 @@
+{
+  "name": "signal-breaker-sg4",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN README.md",
+  "description": "Signal-Breaker SG4 — High-throughput FSRS-5 spaced-repetition vocabulary sprint game for China Grade 9 to Singapore Sec 4 GCE O-Level English (Syllabus 1184), with 2,150 British-English words and 22 offline UK audio sprites.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4175",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "validate:data": "node scripts/validate-schema.mjs",
+    "serve": "node serve.mjs",
+    "build:portable": "node scripts/build-portable.mjs",
+    "qa:playtest": "node scripts/qa-playtest.mjs"
+  },
+  "dependencies": {
+    "ts-fsrs": "^5.2.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.4.5"
+  }
+}

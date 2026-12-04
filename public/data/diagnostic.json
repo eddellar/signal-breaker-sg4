@@ -1,0 +1,677 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "diag_b1_01",
+      "band": 1,
+      "is_pseudoword": false,
+      "headword": "obtain",
+      "uk_ipa": "/əbˈteɪn/",
+      "pos": "verb",
+      "correct_en": "to get or acquire something through effort or a process",
+      "correct_cn": "获得；取得",
+      "distractors_en": [
+        "to hold back or delay something",
+        "to examine closely for errors",
+        "to give up a claim voluntarily"
+      ],
+      "distractors_cn": ["阻挡；拖延", "仔细审查", "自愿放弃"]
+    },
+    {
+      "id": "diag_b1_02",
+      "band": 1,
+      "is_pseudoword": false,
+      "headword": "reluctant",
+      "uk_ipa": "/rɪˈlʌk.tənt/",
+      "pos": "adj",
+      "correct_en": "unwilling and hesitant to do something",
+      "correct_cn": "不情愿的；勉强的",
+      "distractors_en": [
+        "eager and quick to volunteer",
+        "confident in one's judgement",
+        "no longer useful or needed"
+      ],
+      "distractors_cn": ["热切主动的", "判断自信的", "多余无用的"]
+    },
+    {
+      "id": "diag_b1_03",
+      "band": 1,
+      "is_pseudoword": false,
+      "headword": "approach",
+      "uk_ipa": "/əˈprəʊtʃ/",
+      "pos": "verb",
+      "correct_en": "to move nearer to or begin dealing with something",
+      "correct_cn": "接近；着手处理",
+      "distractors_en": [
+        "to officially praise someone's work",
+        "to withdraw from an agreement",
+        "to repeat an argument loudly"
+      ],
+      "distractors_cn": ["正式赞扬", "退出协议", "大声重复"]
+    },
+    {
+      "id": "diag_b1_04",
+      "band": 1,
+      "is_pseudoword": false,
+      "headword": "reveal",
+      "uk_ipa": "/rɪˈviːl/",
+      "pos": "verb",
+      "correct_en": "to make previously hidden or secret information known",
+      "correct_cn": "揭示；透露",
+      "distractors_en": [
+        "to hide facts from the public",
+        "to change a plan at short notice",
+        "to repair something damaged"
+      ],
+      "distractors_cn": ["隐瞒事实", "临时更改计划", "修复破损之处"]
+    },
+    {
+      "id": "diag_b1_05",
+      "band": 1,
+      "is_pseudoword": false,
+      "headword": "persuade",
+      "uk_ipa": "/pəˈsweɪd/",
+      "pos": "verb",
+      "correct_en": "to convince someone to do or believe something through reasoning",
+      "correct_cn": "说服；劝说",
+      "distractors_en": [
+        "to punish someone for breaking rules",
+        "to follow someone closely in secret",
+        "to prevent someone from speaking"
+      ],
+      "distractors_cn": ["因违规而惩罚", "暗中尾随", "阻止发言"]
+    },
+    {
+      "id": "diag_b1_06",
+      "band": 1,
+      "is_pseudoword": false,
+      "headword": "gradual",
+      "uk_ipa": "/ˈɡrædʒ.u.əl/",
+      "pos": "adj",
+      "correct_en": "happening slowly and steadily over a period of time",
+      "correct_cn": "逐渐的；逐步的",
+      "distractors_en": [
+        "occurring suddenly without warning",
+        "thankful for help received",
+        "strictly limited to formal occasions"
+      ],
+      "distractors_cn": ["突然发生的", "心怀感激的", "仅限正式场合的"]
+    },
+    {
+      "id": "diag_b1_07",
+      "band": 1,
+      "is_pseudoword": false,
+      "headword": "essential",
+      "uk_ipa": "/ɪˈsen.ʃəl/",
+      "pos": "adj",
+      "correct_en": "absolutely necessary and fundamentally important",
+      "correct_cn": "必不可少的；核心的",
+      "distractors_en": [
+        "optional and easily skipped",
+        "difficult to notice at first glance",
+        "costing more than expected"
+      ],
+      "distractors_cn": ["可有可无的", "难以察觉的", "花费高昂的"]
+    },
+    {
+      "id": "diag_b1_08",
+      "band": 1,
+      "is_pseudoword": false,
+      "headword": "consequence",
+      "uk_ipa": "/ˈkɒn.sɪ.kwəns/",
+      "pos": "noun",
+      "correct_en": "a result or effect of an earlier action or condition",
+      "correct_cn": "后果；结果",
+      "distractors_en": [
+        "an inner moral sense of right and wrong",
+        "a formal sequence of musical notes",
+        "an arrangement made before an event"
+      ],
+      "distractors_cn": ["良心；是非观", "乐曲顺序", "事前安排"]
+    },
+    {
+      "id": "diag_b2_01",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "deter",
+      "uk_ipa": "/dɪˈtɜː/",
+      "pos": "verb",
+      "correct_en": "to discourage someone from acting by instilling fear of consequences",
+      "correct_cn": "威慑；制止",
+      "distractors_en": [
+        "to postpone an event to a later date",
+        "to inspect goods at a border",
+        "to encourage greater participation"
+      ],
+      "distractors_cn": ["推迟延期", "检查货物", "鼓励参与"]
+    },
+    {
+      "id": "diag_b2_02",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "allocate",
+      "uk_ipa": "/ˈæl.ə.keɪt/",
+      "pos": "verb",
+      "correct_en": "to distribute resources or duties for a specific purpose",
+      "correct_cn": "分配；拨出（资源）",
+      "distractors_en": [
+        "to move an office to a new district",
+        "to argue publicly in favour of a cause",
+        "to gather evidence from witnesses"
+      ],
+      "distractors_cn": ["搬迁至新址", "公开倡导", "向证人取证"]
+    },
+    {
+      "id": "diag_b2_03",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "feasible",
+      "uk_ipa": "/ˈfiː.zə.bəl/",
+      "pos": "adj",
+      "correct_en": "possible and practical to carry out successfully",
+      "correct_cn": "可行的；行得通的",
+      "distractors_en": [
+        "easily broken or damaged",
+        "likely to cause fierce disagreement",
+        "impossible to verify with data"
+      ],
+      "distractors_cn": ["脆弱易碎的", "引发争执的", "无法核实的"]
+    },
+    {
+      "id": "diag_b2_04",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "coherent",
+      "uk_ipa": "/kəʊˈhɪə.rənt/",
+      "pos": "adj",
+      "correct_en": "logical, clear, and well-connected as a unified whole",
+      "correct_cn": "连贯的；条理清晰的",
+      "distractors_en": [
+        "existing naturally from birth",
+        "willing to cooperate with others",
+        "strictly enforcing every rule"
+      ],
+      "distractors_cn": ["与生俱来的", "乐于合作的", "严格执法的"]
+    },
+    {
+      "id": "diag_b2_05",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "prevail",
+      "uk_ipa": "/prɪˈveɪl/",
+      "pos": "verb",
+      "correct_en": "to prove more powerful, win out, or be widespread",
+      "correct_cn": "占上风；盛行；获胜",
+      "distractors_en": [
+        "to stop an event from happening",
+        "to complain loudly about unfairness",
+        "to reveal a confidential plan"
+      ],
+      "distractors_cn": ["阻止发生", "大声抱怨", "泄露机密"]
+    },
+    {
+      "id": "diag_b2_06",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "subsequent",
+      "uk_ipa": "/ˈsʌb.sɪ.kwənt/",
+      "pos": "adj",
+      "correct_en": "coming after or following something else in time",
+      "correct_cn": "随后的；后来的",
+      "distractors_en": [
+        "happening at the exact same moment",
+        "less important than the main issue",
+        "occurring repeatedly without pause"
+      ],
+      "distractors_cn": ["同时发生的", "次要的", "反复不断的"]
+    },
+    {
+      "id": "diag_b2_07",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "tangible",
+      "uk_ipa": "/ˈtæn.dʒə.bəl/",
+      "pos": "adj",
+      "correct_en": "real, concrete, and clearly perceptible or measurable",
+      "correct_cn": "切实的；有形的",
+      "distractors_en": [
+        "brief and quickly forgotten",
+        "easily irritated by small delays",
+        "purely theoretical and abstract"
+      ],
+      "distractors_cn": ["短暂易忘的", "容易恼怒的", "纯理论抽象的"]
+    },
+    {
+      "id": "diag_b2_08",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "compelling",
+      "uk_ipa": "/kəmˈpel.ɪŋ/",
+      "pos": "adj",
+      "correct_en": "powerfully persuasive or holding attention irresistibly",
+      "correct_cn": "极具说服力的；扣人心弦的",
+      "distractors_en": [
+        "required by law with no choice",
+        "competing directly for the same prize",
+        "hard to understand due to jargon"
+      ],
+      "distractors_cn": ["法律强制的", "直接竞争的", "晦涩难懂的"]
+    },
+    {
+      "id": "diag_b2_09",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "plausible",
+      "uk_ipa": "/ˈplɔː.zə.bəl/",
+      "pos": "adj",
+      "correct_en": "seeming reasonable, believable, or probable",
+      "correct_cn": "合情合理的；貌似可信的",
+      "distractors_en": [
+        "worthy of loud public applause",
+        "clearly false and absurd",
+        "flexible enough to bend easily"
+      ],
+      "distractors_cn": ["值得鼓掌的", "荒谬虚假的", "柔韧可弯曲的"]
+    },
+    {
+      "id": "diag_b2_10",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "adverse",
+      "uk_ipa": "/ˈæd.vɜːs/",
+      "pos": "adj",
+      "correct_en": "unfavourable, harmful, or preventing success",
+      "correct_cn": "不利的；有害的",
+      "distractors_en": [
+        "strongly opposed to taking risks",
+        "having a wide range of varieties",
+        "publicly promoted in media campaigns"
+      ],
+      "distractors_cn": ["强烈厌恶风险的", "多样化的", "公开宣传的"]
+    },
+    {
+      "id": "diag_b2_11",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "fluctuate",
+      "uk_ipa": "/ˈflʌk.tʃu.eɪt/",
+      "pos": "verb",
+      "correct_en": "to rise and fall irregularly in level, number, or amount",
+      "correct_cn": "波动；起伏不定",
+      "distractors_en": [
+        "to remain completely steady over time",
+        "to overflow violently across boundaries",
+        "to decline steadily to zero"
+      ],
+      "distractors_cn": ["长期保持稳定", "猛烈溢出", "持续跌至零"]
+    },
+    {
+      "id": "diag_b2_12",
+      "band": 2,
+      "is_pseudoword": false,
+      "headword": "reconcile",
+      "uk_ipa": "/ˈrek.ən.saɪl/",
+      "pos": "verb",
+      "correct_en": "to restore friendly relations or make opposing ideas compatible",
+      "correct_cn": "调和；使和解",
+      "distractors_en": [
+        "to cancel a previous official decision",
+        "to recall vivid childhood memories",
+        "to divide a group into rival factions"
+      ],
+      "distractors_cn": ["撤销决定", "回忆往事", "分裂群体"]
+    },
+    {
+      "id": "diag_b3_01",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "bemused",
+      "uk_ipa": "/bɪˈmjuːzd/",
+      "pos": "adj",
+      "correct_en": "puzzled, bewildered, or slightly confused",
+      "correct_cn": "困惑的；茫然的",
+      "distractors_en": [
+        "mildly entertained and smiling quietly",
+        "deeply moved to tears of sympathy",
+        "irritated by repeated interruptions"
+      ],
+      "distractors_cn": ["暗自发笑的", "深受感动的", "因打断而恼火的"]
+    },
+    {
+      "id": "diag_b3_02",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "wry",
+      "uk_ipa": "/raɪ/",
+      "pos": "adj",
+      "correct_en": "showing dry, slightly mocking or ironic humour",
+      "correct_cn": "带讽刺意味的；冷幽默的",
+      "distractors_en": [
+        "filled with open, bitter rage",
+        "cautious and alert to hidden danger",
+        "completely sincere and earnest"
+      ],
+      "distractors_cn": ["满腔怒火的", "警惕小心的", "完全真诚恳切的"]
+    },
+    {
+      "id": "diag_b3_03",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "callous",
+      "uk_ipa": "/ˈkæl.əs/",
+      "pos": "adj",
+      "correct_en": "showing cruel and insensitive disregard for others' suffering",
+      "correct_cn": "冷酷无情的；麻木不仁的",
+      "distractors_en": [
+        "careless due to youthful inexperience",
+        "loudly boastful about personal wealth",
+        "cautious when making financial choices"
+      ],
+      "distractors_cn": ["年少轻狂的", "炫耀财富的", "理财谨慎的"]
+    },
+    {
+      "id": "diag_b3_04",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "forlorn",
+      "uk_ipa": "/fəˈlɔːn/",
+      "pos": "adj",
+      "correct_en": "pitifully sad, lonely, and seemingly abandoned",
+      "correct_cn": "孤苦伶仃的；凄凉无望的",
+      "distractors_en": [
+        "furious at an unexpected betrayal",
+        "proudly independent and self-reliant",
+        "nostalgic for joyful past triumphs"
+      ],
+      "distractors_cn": ["因背叛而震怒的", "骄傲自立的", "怀念昔日荣光的"]
+    },
+    {
+      "id": "diag_b3_05",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "resolute",
+      "uk_ipa": "/ˈrez.ə.luːt/",
+      "pos": "adj",
+      "correct_en": "admirably purposeful, determined, and unwavering",
+      "correct_cn": "坚决的；坚定不移的",
+      "distractors_en": [
+        "hesitant and easily swayed by pressure",
+        "accepting defeat without protest",
+        "strictly isolated from society"
+      ],
+      "distractors_cn": ["犹豫动摇的", "认命妥协的", "与世隔绝的"]
+    },
+    {
+      "id": "diag_b3_06",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "credulous",
+      "uk_ipa": "/ˈkredʒ.ə.ləs/",
+      "pos": "adj",
+      "correct_en": "too ready to believe claims without sufficient evidence",
+      "correct_cn": "轻信的；易受骗的",
+      "distractors_en": [
+        "trustworthy and backed by solid proof",
+        "refusing to believe anything at all",
+        "deserving public praise and credit"
+      ],
+      "distractors_cn": ["可靠有据的", "一概不信的", "值得称赞的"]
+    },
+    {
+      "id": "diag_b3_07",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "compliment",
+      "uk_ipa": "/ˈkɒm.plɪ.mənt/",
+      "pos": "noun",
+      "correct_en": "a polite expression of praise or admiration",
+      "correct_cn": "赞美；恭维",
+      "distractors_en": [
+        "something that completes or enhances a pair",
+        "a formal statement of dissatisfaction",
+        "an official rule enforcing compliance"
+      ],
+      "distractors_cn": ["互补之物", "正式投诉", "合规条文"]
+    },
+    {
+      "id": "diag_b3_08",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "illicit",
+      "uk_ipa": "/ɪˈlɪs.ɪt/",
+      "pos": "adj",
+      "correct_en": "forbidden by law, rules, or social custom",
+      "correct_cn": "非法的；违禁的",
+      "distractors_en": [
+        "drawn out subtly from a speaker",
+        "stated plainly with zero ambiguity",
+        "unable to read or write fluently"
+      ],
+      "distractors_cn": ["巧妙引出的", "明确直白的", "不识字的"]
+    },
+    {
+      "id": "diag_b3_09",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "uninterested",
+      "uk_ipa": "/ʌnˈɪn.trə.stɪd/",
+      "pos": "adj",
+      "correct_en": "bored or lacking curiosity and concern",
+      "correct_cn": "不感兴趣的；冷淡的",
+      "distractors_en": [
+        "impartial and free from personal bias",
+        "actively hostile towards an idea",
+        "unaware of an ongoing danger"
+      ],
+      "distractors_cn": ["公正无私的", "强烈敌视的", "毫无察觉的"]
+    },
+    {
+      "id": "diag_b3_10",
+      "band": 3,
+      "is_pseudoword": false,
+      "headword": "infer",
+      "uk_ipa": "/ɪnˈfɜː/",
+      "pos": "verb",
+      "correct_en": "to deduce a conclusion from evidence and reasoning",
+      "correct_cn": "推断；推论",
+      "distractors_en": [
+        "to hint indirectly without stating outright",
+        "to meddle in another person's affairs",
+        "to postpone a judgement indefinitely"
+      ],
+      "distractors_cn": ["间接暗示", "干涉他人事务", "无限期搁置"]
+    },
+    {
+      "id": "diag_b4_01",
+      "band": 4,
+      "is_pseudoword": false,
+      "headword": "ameliorate",
+      "uk_ipa": "/əˈmiː.li.ə.reɪt/",
+      "pos": "verb",
+      "correct_en": "to make an unsatisfactory or harsh condition better",
+      "correct_cn": "改善；减轻（困境）",
+      "distractors_en": [
+        "to worsen an already fragile situation",
+        "to imitate a respected role model",
+        "to destroy a structure completely"
+      ],
+      "distractors_cn": ["加剧恶化", "效仿榜样", "彻底摧毁"]
+    },
+    {
+      "id": "diag_b4_02",
+      "band": 4,
+      "is_pseudoword": false,
+      "headword": "ephemeral",
+      "uk_ipa": "/ɪˈfem.ər.əl/",
+      "pos": "adj",
+      "correct_en": "lasting for only a very brief period of time",
+      "correct_cn": "转瞬即逝的；短暂的",
+      "distractors_en": [
+        "enduring across many generations",
+        "delicate and gracefully refined",
+        "widespread across all regions"
+      ],
+      "distractors_cn": ["世代长存的", "精致优雅的", "遍布各地的"]
+    },
+    {
+      "id": "diag_b4_03",
+      "band": 4,
+      "is_pseudoword": false,
+      "headword": "incongruous",
+      "uk_ipa": "/ɪnˈkɒŋ.ɡru.əs/",
+      "pos": "adj",
+      "correct_en": "out of place or not in harmony with its surroundings",
+      "correct_cn": "格格不入的；不协调的",
+      "distractors_en": [
+        "harmless and unlikely to cause offence",
+        "impossible to defeat or overcome",
+        "secretly planned behind closed doors"
+      ],
+      "distractors_cn": ["无害的", "不可战胜的", "暗中策划的"]
+    },
+    {
+      "id": "diag_b4_04",
+      "band": 4,
+      "is_pseudoword": false,
+      "headword": "vehement",
+      "uk_ipa": "/ˈviː.ə.mənt/",
+      "pos": "adj",
+      "correct_en": "showing forceful, intense, and passionate feeling",
+      "correct_cn": "激烈的；强烈激昂的",
+      "distractors_en": [
+        "quietly polite and self-effacing",
+        "poisonous and spitefully harmful",
+        "vague and lacking clear focus"
+      ],
+      "distractors_cn": ["谦逊克制的", "有毒恶毒的", "含糊不清的"]
+    },
+    {
+      "id": "diag_b4_05",
+      "band": 4,
+      "is_pseudoword": false,
+      "headword": "sardonic",
+      "uk_ipa": "/sɑːˈdɒn.ɪk/",
+      "pos": "adj",
+      "correct_en": "grimly mocking, cynical, and scornfully humorous",
+      "correct_cn": "冷嘲热讽的；讥诮的",
+      "distractors_en": [
+        "dignified and quietly respectful",
+        "overflowing with warm nostalgia",
+        "deeply anxious about the future"
+      ],
+      "distractors_cn": ["庄重恭敬的", "温情怀旧的", "忧心未来的"]
+    },
+    {
+      "id": "diag_b4_06",
+      "band": 4,
+      "is_pseudoword": false,
+      "headword": "entrenched",
+      "uk_ipa": "/ɪnˈtrentʃt/",
+      "pos": "adj",
+      "correct_en": "firmly established and very difficult to change",
+      "correct_cn": "根深蒂固的；难以动摇的",
+      "distractors_en": [
+        "newly introduced on a trial basis",
+        "exhausted from prolonged physical labour",
+        "cut off from basic necessities"
+      ],
+      "distractors_cn": ["试行新推的", "筋疲力尽的", "匮乏短缺的"]
+    },
+    {
+      "id": "diag_b4_07",
+      "band": 4,
+      "is_pseudoword": false,
+      "headword": "equivocal",
+      "uk_ipa": "/ɪˈkwɪv.ə.kəl/",
+      "pos": "adj",
+      "correct_en": "deliberately ambiguous or open to conflicting interpretations",
+      "correct_cn": "模棱两可的；含糊其辞的",
+      "distractors_en": [
+        "equal in value, rank, or importance",
+        "spoken loudly with clear conviction",
+        "fair and balanced to both sides"
+      ],
+      "distractors_cn": ["等价同等的", "坚定高声的", "公正平衡的"]
+    },
+    {
+      "id": "diag_b4_08",
+      "band": 4,
+      "is_pseudoword": false,
+      "headword": "poignant",
+      "uk_ipa": "/ˈpɔɪ.njənt/",
+      "pos": "adj",
+      "correct_en": "evoking a keen sense of sadness, regret, or touching emotion",
+      "correct_cn": "令人动容的；凄美心酸的",
+      "distractors_en": [
+        "sharp and unpleasantly strong in smell",
+        "arrogantly dismissive of beginners",
+        "directly relevant to a legal debate"
+      ],
+      "distractors_cn": ["气味刺鼻的", "傲慢轻视的", "切中法律要点的"]
+    },
+    {
+      "id": "diag_b0_01",
+      "band": 0,
+      "is_pseudoword": true,
+      "headword": "mensible",
+      "uk_ipa": "/ˈmen.sɪ.bəl/",
+      "pos": "adj",
+      "correct_en": "capable of being measured accurately in small increments",
+      "correct_cn": "可微距测量的",
+      "distractors_en": [
+        "willing to forgive minor social mistakes",
+        "occurring once every calendar month",
+        "sensitive to sudden drops in temperature"
+      ],
+      "distractors_cn": ["宽容小错的", "每月一次的", "对降温敏感的"]
+    },
+    {
+      "id": "diag_b0_02",
+      "band": 0,
+      "is_pseudoword": true,
+      "headword": "platery",
+      "uk_ipa": "/ˈpleɪ.tər.i/",
+      "pos": "noun",
+      "correct_en": "excessive praise offered solely to gain political favour",
+      "correct_cn": "逢迎讨好之辞",
+      "distractors_en": [
+        "a workshop where metallic sheets are forged",
+        "a formal banquet held for senior officials",
+        "a flat highland region between steep valleys"
+      ],
+      "distractors_cn": ["金属薄板工坊", "高级正式宴会", "谷间高地平原"]
+    },
+    {
+      "id": "diag_b0_03",
+      "band": 0,
+      "is_pseudoword": true,
+      "headword": "bregal",
+      "uk_ipa": "/ˈbriː.ɡəl/",
+      "pos": "adj",
+      "correct_en": "sparing and overly cautious with public expenditure",
+      "correct_cn": "在公款支出上过度节俭的",
+      "distractors_en": [
+        "stately and suited to ceremonial authority",
+        "brittle and prone to snapping under strain",
+        "brief yet sharply persuasive in tone"
+      ],
+      "distractors_cn": ["庄严仪式的", "脆弱易断的", "简短犀利的"]
+    },
+    {
+      "id": "diag_b0_04",
+      "band": 0,
+      "is_pseudoword": true,
+      "headword": "clandish",
+      "uk_ipa": "/ˈklæn.dɪʃ/",
+      "pos": "adj",
+      "correct_en": "conducted quietly in secret to avoid public scrutiny",
+      "correct_cn": "暗中秘密进行的",
+      "distractors_en": [
+        "bizarre and far removed from normal taste",
+        "loyal exclusively to one's immediate circle",
+        "clumsy when handling delicate negotiations"
+      ],
+      "distractors_cn": ["古怪离奇的", "唯小圈子马首是瞻的", "谈判笨拙的"]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 eddellar
+
+Scope
+=====
+This license applies to all original audio and visual media assets in this
+repository, including:
+- Offline British-English voice sprites under `public/assets/audio/`
+- Documentation screenshots under `docs/screenshots/`
+
+Separate License Scopes
+=======================
+- Source code, build tooling, and scripts (`src/`, `scripts/`, `portable/`,
+  `serve.mjs`) are licensed under the **MIT License** (see `LICENSE`).
+- Lexical JSON datasets under `public/data/` incorporate open linguistic
+  references (NGSL/NAWL, Wiktionary/Kaikki, CC-CEDICT, Octanove, OEWN, CEFR-J)
+  and are licensed under **CC BY-SA 4.0** to honour upstream ShareAlike terms
+  (see `public/data/DATA_LICENSE.md`).
+
+Summary of CC BY-NC-SA 4.0 Terms
+================================
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+- Attribution — You must give appropriate credit (citing `eddellar/signal-breaker-sg4`),
+  provide a link to the license, and indicate if changes were made.
+- NonCommercial — You may not use the material for commercial purposes
+  (including paid courses, commercial tutoring apps, or reselling packages).
+- ShareAlike — If you remix, transform, or build upon the material, you must
+  distribute your contributions under the same license as the original.
+- No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license permits.
+
+Full Legal Code
+===============
+The complete legal text of CC BY-NC-SA 4.0 is available at:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode

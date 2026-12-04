@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "schema": "sg4-vocab-2020-12",
+  "license": "CC BY-SA 4.0",
+  "packs": [
+    {
+      "id": "p0-bridge",
+      "tier": "Bridge",
+      "file": "./data/p0-bridge.json",
+      "count": 650
+    },
+    {
+      "id": "p0-core",
+      "tier": "P0",
+      "file": "./data/p0-core.json",
+      "count": 500
+    },
+    {
+      "id": "p1-distinction",
+      "tier": "P1",
+      "file": "./data/p1-distinction.json",
+      "count": 600
+    },
+    {
+      "id": "p2-polish",
+      "tier": "P2",
+      "file": "./data/p2-polish.json",
+      "count": 400
+    }
+  ],
+  "diagnostic": "./data/diagnostic.json",
+  "distractorIndex": "./data/distractor-index.json",
+  "ukUsVariants": "./data/uk-us-variants.json",
+  "audioManifest": "./data/audio-manifest.json"
+}

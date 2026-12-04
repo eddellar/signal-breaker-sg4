@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build & deployment outputs
+dist/
+.cloudflare/
+release/
+
+# Local caches & temporary authoring batches
+.cache/
+scripts/batches/
+
+# Local save / runtime data
+userdata/
+*.log
+npm-debug.log*
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
