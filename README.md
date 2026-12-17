@@ -15,7 +15,8 @@
 ## 🚀 立即开始 / Quick Play
 
 - **🌐 在线试玩（手机 & 电脑浏览器即开即玩，本地自动存档）**：
-  👉 **https://signal-breaker-sg4.eddellarus.workers.dev**
+  👉 **https://signal.edde.top**
+  *(过渡期并行保留旧入口 `https://signal-breaker-sg4.eddellarus.workers.dev` 供导出本地存档。)*
 - **📦 Windows 免安装绿色便携版（免装 Node.js，解压即玩，U 盘带走 `userdata/save.json` 进度）**：
   👉 **[前往 Releases 下载最新便携版 ZIP](https://github.com/eddellar/signal-breaker-sg4/releases/latest)**
 - **🦁 剧情升级姊妹篇 ·《狮城转学生：校园大侦探》**：
